@@ -1,5 +1,3 @@
-# How to setup and use 
-
 ## Windows
 
 1. Clone/download the repository.
