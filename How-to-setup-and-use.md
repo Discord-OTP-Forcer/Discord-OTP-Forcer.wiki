@@ -1,8 +1,8 @@
-## Requirements
+### Requirements
 - Python (https://www.python.org/downloads)
 - Google Chrome (https://www.google.com/chrome)
-
-## Windows
+---
+### Windows
 
 1. Clone/download the repository.
     - Download repository (https://github.com/Derpitron/Discord-OTP-Forcer/archive/refs/heads/main.zip)
@@ -18,8 +18,8 @@
 4. Run `scripts/Windows/start.bat`, Follow the instructions in the command prompt. 
 5. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
 6. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
-
-## Mac OS, Linux, other Non Windows based OS
+---
+### Mac OS, Linux, other Non Windows based OS
 1. Clone/download the repository, and `cd` to it
 ```
 git clone https://github.com/hydino2085143/Discord-OTP-Forcer.git
@@ -38,8 +38,8 @@ python main.py
 ```
 5. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
 6. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
-
-## Filling out the cfg.yml
+---
+### Filling out the cfg.yml
 The program has two modes `Reset` and `login` we'll need to set `programMode` to one of these.
  * `programMode:"Reset"` Will set the program to password reset mode.
  * `programMode:"Login"` Will set the program to login mode.
@@ -48,10 +48,11 @@ After you've set the mode you'll need to chose what type of code you want the pr
  * `codeMode:"normal"` Generates a 6-digit numeric 'normal' code.
  * `codeMode:"backup"` Generates an 8-digit alphanumeric 'backup' code.
  * `codeMode:"both"` Generates a code with a random possibility of being 'normal' or 'backup' type.
-
+ 
 If you plan on using the `Reset` mode you'll need to fill out the `newPassword` and `resetToken` fields.
 
-## How to get your token
+---
+### How to get your token
 1. Go to https://discord.com/login and enter the email for the account and click forgot password.
 
 ![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(1).png)
