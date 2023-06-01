@@ -1,0 +1,50 @@
+# How to setup and use 
+
+## Windows
+
+1. Clone/download the repository.
+    - Download repository (https://github.com/Derpitron/Discord-OTP-Forcer/archive/refs/heads/main.zip)
+
+    *Or,*
+    
+    - Clone with Git
+    ```
+      git clone https://github.com/Derpitron/Discord-OTP-Forcer.git
+      ```
+2. Go to the location you installed the repository and run `scripts/Windows/setup.bat`.
+3. The requisite dependencies with install then the `user/cfg.yml` file will open, fill out the necessary credentials then save and close notepad. 
+4. Run `scripts/Windows/start.bat`, Follow the instructions in the command prompt. 
+5. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
+6. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
+
+## Mac OS, Linux, other Non Windows based OS
+1. Clone/download the repository, and `cd` to it
+```
+git clone https://github.com/hydino2085143/Discord-OTP-Forcer.git
+```
+```
+cd Discord-OTP-Forcer
+```
+2. Install the requisite dependencies.
+```
+pip install -r requirements.txt
+```
+3. Fill out the necessary credentials in the `user/cfg.yml` file.
+4. Run the `main.py` file.
+```
+python main.py
+```
+5. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
+6. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
+
+## Filling out the cfg.yml
+The program has two modes `Reset` and `login` we'll need to set `programMode` to one of these.
+ * `programMode:"Reset"` Will set the program to password reset mode.
+ * `programMode:"Login"` Will set the program to login mode.
+
+After you've set the mode you'll need to chose what type of code you want the program to use, The program currently has 3 modes to choose from.
+ * `codeMode:"normal"` Generates a 6-digit numeric 'normal' code.
+ * `codeMode:"backup"` Generates an 8-digit alphanumeric 'backup' code.
+ * `codeMode:"both"` Generates a code with a random possibility of being 'normal' or 'backup' type.
+
+If you plan on using the `Reset` mode you'll need to fill out the `newPassword` and `resetToken` fields, Instructions on how to obtain this token can be found [here]().
