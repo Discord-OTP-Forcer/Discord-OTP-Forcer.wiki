@@ -45,4 +45,19 @@ After you've set the mode you'll need to chose what type of code you want the pr
  * `codeMode:"backup"` Generates an 8-digit alphanumeric 'backup' code.
  * `codeMode:"both"` Generates a code with a random possibility of being 'normal' or 'backup' type.
 
-If you plan on using the `Reset` mode you'll need to fill out the `newPassword` and `resetToken` fields, Instructions on how to obtain this token can be found [here]().
+If you plan on using the `Reset` mode you'll need to fill out the `newPassword` and `resetToken` fields.
+
+## How to get your token
+1. Go to https://discord.com/login and enter the email for the account and click forgot password.
+
+![plot](./docs/assets/passreset-token-instructions/readme(1).png)
+
+2. Find the password reset email and click reset password.
+
+![plot](./docs/assets/passreset-token-instructions/readme(2).png)
+
+3. Your token will be in the URL for the password reset page.
+
+![plot](./docs/assets/passreset-token-instructions/readme(3).png)
+
+_**You only need the part after `https://discord.com/reset#token=` the program will not work if you put the entire URL.**_
