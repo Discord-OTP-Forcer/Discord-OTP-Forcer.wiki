@@ -50,14 +50,14 @@ If you plan on using the `Reset` mode you'll need to fill out the `newPassword` 
 ## How to get your token
 1. Go to https://discord.com/login and enter the email for the account and click forgot password.
 
-![plot](./docs/assets/passreset-token-instructions/readme(1).png)
+![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(1).png)
 
 2. Find the password reset email and click reset password.
 
-![plot](./docs/assets/passreset-token-instructions/readme(2).png)
+![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(2).png)
 
 3. Your token will be in the URL for the password reset page.
 
-![plot](./docs/assets/passreset-token-instructions/readme(3).png)
+![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(3).png)
 
 _**You only need the part after `https://discord.com/reset#token=` the program will not work if you put the entire URL.**_
