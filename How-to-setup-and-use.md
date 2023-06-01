@@ -1,3 +1,7 @@
+## Requirements
+- Python (https://www.python.org/downloads)
+- Google Chrome (https://www.google.com/chrome)
+
 ## Windows
 
 1. Clone/download the repository.
