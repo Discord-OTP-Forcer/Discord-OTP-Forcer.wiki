@@ -40,9 +40,9 @@ python main.py
 6. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
 ---
 ### Filling out the cfg.yml
-The program has two modes `Reset` and `login` we'll need to set `programMode` to one of these.
- * `programMode:"Reset"` Will set the program to password reset mode.
- * `programMode:"Login"` Will set the program to login mode.
+The program has two modes `reset` and `login` we'll need to set `programMode` to one of these.
+ * `programMode:"reset"` Will set the program to password reset mode.
+ * `programMode:"login"` Will set the program to login mode.
 
 After you've set the mode you'll need to chose what type of code you want the program to use, The program currently has 3 modes to choose from.
  * `codeMode:"normal"` Generates a 6-digit numeric 'normal' code.
