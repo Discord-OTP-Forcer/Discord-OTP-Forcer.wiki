@@ -17,7 +17,7 @@
 3. The requisite dependencies with install then the `config/account.yml` and `config/program.yml` files will open, fill out the necessary credentials then save and close notepad. 
 4. Run `scripts/Windows/start.bat`, Follow the instructions in the command prompt. 
 5. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
-6. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
+6. Wait for either a successful login, or a closed browser window (Failure to brute force codes). Go to the "Running the program" section for the main instructions.
 ---
 ### Mac OS, Linux, other Non Windows based OS
 1. Clone/download the repository, and `cd` to it
@@ -35,12 +35,23 @@ pip install -r requirements.txt
 3. Fill in the files in the `config` folder as shown below:
 4. Fill out the necessary credentials in the `config/account.yml` file.
 5. Fill out the necessary program configuration options in `config/program.yml` file.
+
+# Running the program
 6. Run the `main.py` file.
 ```
 python main.py
 ```
 7. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
-8. Wait for either a successful login, or a closed browser window (Failure to brute force codes)
+8. **Wait for either a successful login**, or a closed browser window (Failure to brute force codes)
+9. If it succeeds, **The program will PRINT YOUR ACCOUNT TOKEN TO CONSOLE**. Be warned and don't run this where someone else could access the log. **It will also save it to a file in `secret/token.txt`**.
+10. **Do not log out of discord.com on that browser window at all**. Even if the browser closes, that's fine. just **do NOT log out** under any circumstances or the token will be regenerated, making your currently obtained token invalid and the whole effort is lost.
+11. **You can LOG IN to your account using that token** with this script: https://github.com/JHVIW/Discord-Token-Login-Script. Go to `discord.com/login`, open browser console, paste the script, fill in your account token where it says to, and wait for it to log-in.
+12. As soon as it logs in, **go to User Settings > My Account > Authenticator App > View Backup Codes**. Click it and enter your password, or your newPassword if you were in Reset mode.
+13. It may ask you for an email verification code. Check your account's registered mail for this and enter it.
+14. **You'll see your account's backup codes. SAVE THEM.** SCREENSHOT THIS 15 TIMES AND SAVE 3 COPIES OF IT ON GOOGLE DRIVE, AND YOUR HARD DRIVE, YOUR PHONE, WRITTEN ON A PIECE OF PAPER, ETC.
+15. After having saved one of these backup codes, **click Remove Authenticator App** above and enter one of the backup codes you just obtained above.
+16. Now your account is liberated. Feel free to do whatever you want with it but remember to **save all details** you change.
+
 ---
 ### Filling out the program.yml file
 The program has two modes `Reset` and `Login` we'll need to set `programMode` to one of these.
