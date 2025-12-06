@@ -24,6 +24,9 @@ Instructions on how to setup and use this program can be found on the [wiki](htt
 - Robust easy to read log formatting
 - User friendly
 
+> [!WARNING]  
+> If the program is succesful, your account token gets saved to the file `secret/token.txt` by default, **even if logging is disabled!** This is to prevent people from losing their account. It's so rare that a success occurs that I feel it was necessary for people to have it saved even if they're away from their device or inattentive.
+
 # Dependencies
 - Google Chrome
 - Python >= 3.13
