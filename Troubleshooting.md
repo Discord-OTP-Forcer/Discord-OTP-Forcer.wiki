@@ -4,6 +4,8 @@ Troubleshooting
 
 <p align="center">
 <b>This part of the wiki should hopefully help you when something isn't working right.</b> The first thing to do before filing an issue is<br>1. check here for any issues you might face, <br>2. search the web for the error and try to solve it yourself.<br> If that doesn't work for you, feel free to file an issue with the details.
+
+You might also want to check out this page for fixes: https://github.com/Derpitron/Discord-OTP-Forcer/discussions/categories/tips-tricks-hacks
 </p>
 
 ---
