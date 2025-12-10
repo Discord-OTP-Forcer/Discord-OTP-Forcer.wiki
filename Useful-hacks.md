@@ -1,3 +1,5 @@
+You might also want to check out this page for hacks and tricks: https://github.com/Derpitron/Discord-OTP-Forcer/discussions/categories/tips-tricks-hacks
+
 # Change the ratelimit/delay duration
 Modify the `config/program.yml` file, and find the `AttemptDelay` variables. Change their values as you want, to adjust the delays of the program between codes.
 
