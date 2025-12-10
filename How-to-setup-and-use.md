@@ -1,3 +1,7 @@
+### Video Walkthrough
+https://www.youtube.com/watch?v=v4skgYVmvQg
+[Aglitar](https://github.com/Aglitar) made this video tutorial on how to use it. You can follow this along if the instructions below don't help you
+
 ### Requirements
 - Python >= 3.13 (https://www.python.org/downloads)
 - Google Chrome (https://www.google.com/chrome)
