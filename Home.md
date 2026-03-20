@@ -30,7 +30,7 @@ Instructions on how to setup and use this program can be found on the [wiki](htt
 # Dependencies
 - Google Chrome
 - Python >= 3.13
-- All the libraries in `requirements.txt`
+- All the libraries in `dependencies.txt`
 
 ---
 
