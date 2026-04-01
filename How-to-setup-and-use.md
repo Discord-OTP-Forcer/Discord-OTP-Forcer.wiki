@@ -1,10 +1,17 @@
+> [!NOTE]
+> The wiki has been moved to a documentation website which should make it easier to follow. This wiki may not be as up to date or may even be removed at any point. You should go to https://discord-otp-forcer.codeberg.page/en/user/setup/ instead.
+
 ### Video Walkthrough
-https://www.youtube.com/watch?v=v4skgYVmvQg
 [Aglitar](https://github.com/Aglitar) made this video tutorial on how to use it. You can follow this along if the instructions below don't help you
+<br><br>
+https://www.youtube.com/watch?v=v4skgYVmvQg
 
 ### Requirements
 - Python >= 3.13 (https://www.python.org/downloads)
+    - On Windows, make sure you tick `Add to PATH` upon installing to prevent issues!
+ 
 - Google Chrome (https://www.google.com/chrome)
+
 ---
 ### Windows
 
@@ -78,14 +85,14 @@ If you plan on using the `Reset` mode you'll need to fill out the `newPassword` 
 ### How to get your token
 1. Go to https://discord.com/login and enter the email for the account and click forgot password.
 
-![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(1).png)
+![plot](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/raw/branch/main/docs/assets/passreset-token-instructions/readme%281%29.png)
 
 2. Find the password reset email and click reset password.
 
-![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(2).png)
+![plot](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/raw/branch/main/docs/assets/passreset-token-instructions/readme(2).png)
 
 3. Your token will be in the URL for the password reset page.
 
-![plot](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/docs/assets/passreset-token-instructions/readme(3).png)
+![plot](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/raw/branch/main/docs/assets/passreset-token-instructions/readme(3).png)
 
 _**You only need the part after `https://discord.com/reset#token=` the program will not work if you put the entire URL.**
