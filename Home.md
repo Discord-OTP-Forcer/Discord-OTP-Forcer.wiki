@@ -8,7 +8,7 @@ Discord OTP Forcer Wiki
 
 ---
 
-Instructions on how to setup and use this program can be found on the [wiki](https://github.com/Derpitron/Discord-OTP-Forcer/wiki/How-to-setup-and-use)
+See the [new documentation](https://discord-otp-forcer.codeberg.page/en/user/setup/) or the [legacy wiki](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/wiki/How-to-setup-and-use) to get started.
 
 ---
 
@@ -30,26 +30,21 @@ Instructions on how to setup and use this program can be found on the [wiki](htt
 # Dependencies
 - Google Chrome
 - Python >= 3.13
-- All the libraries in `dependencies.txt`
-
----
+- All the libraries in `dependencies.txt` and also in `pyproject.toml`
 
 # Why did I make this?
 In December 2021, I lost access to my passwords and OTP list due to a file syncing issue. I was able to recover most of the credentials, except for my Discord Alt. When I contacted Discord Support, they informed me that due to their security policy, they could not disable 2FA for that account, which while it is understandable, is unfortunate. As a proof-of-concept program, I hacked together this crude script which simply brute forces randomly generated 6 digit numbers to the Discord login's TOTP field.
 
----
-
-# Known Issues
-- Depends on HTML element class names, and en-US localised strings on the screen in order to detect failure/success
-
----
-
 # Credits
-- [SpaghettDev](https://github.com/SpaghettDev) for their [frick-discord-2fa](https://github.com/SpaghettDev/frick-discord-2fa) script, which gave me the base for the codegen.py and textcolor.py libraries. This program wouldn't exist without his inspiration ❤️
+- [Derpitron](https://codeberg.org/derpitron): Creator and Maintainer from April, 2022 to March, 2026
+- [SpaghettDev](https://github.com/SpaghettDev): Creator of [frick-discord-2fa](https://github.com/SpaghettDev/frick-discord-2fa) script. Which gave me the base for the codegen.py and textcolor.py libraries. This program wouldn't exist without his inspiration ❤️
 - [Luminaex](https://github.com/Luminaex) for implementing 8-char Backup OTP code brute-forcing, Password Reset OTP forcing, various bug fixes, and maintaining this program when I couldn't ❤️
 - [progressEdd](https://github.com/progressEdd) for fixing a chromedriver installation bug a while ago ❤️
 - [nyathea](https://github.com/nyathea) for adding a missing config option ❤️
-- [ultrafunkamsterdam](https://github.com/ultrafunkamsterdam) for making and maintaining the `undetected-chromedriver` library that this program uses.
+- [ultrafunkamsterdam](https://github.com/ultrafunkamsterdam): Creator and former maintainer of the `undetected-chromedriver` library that this program was using before ❤️
+- [mdmintz](https://github.com/mdmintz) for making and maintaining [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) library that this program relies on!
+- [MicXDev](https://codeberg.org/MicXDev): Maintainer of cmd files for Windows!
+- [inbydev](https://codeberg.org/inbydev): Maintainer since February, 2026
 
 ---
 # Disclaimer
@@ -67,4 +62,4 @@ In December 2021, I lost access to my passwords and OTP list due to a file synci
     You should have received a copy of the GNU Affero General Public License
     along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-Tldr; I am not responsible for anything you do with this script, and I do not condone (but cannot prevent) the usage of this script to hack into accounts which you do not properly own. The onus is on you to not be evil. Read the [License](https://github.com/Derpitron/Discord-OTP-Forcer/blob/main/LICENSE) for full information on your rights and responsibilities which pertain to this program. 
+Tldr; I am not responsible for anything you do with this script, and I do not condone (but cannot prevent) the usage of this script to hack into accounts which you do not properly own. The onus is on you to not be evil. Read the [licence](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/src/branch/main/LICENSE) for full information on your rights and responsibilities which pertain to this program.
