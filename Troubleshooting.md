@@ -12,7 +12,7 @@ You might also want to check out this page for fixes: https://github.com/Derpitr
 
 | Issue | Possible solution |
 |     :---:      |     :---:     |
-| `'pip' is not recognized as an internal or external command` | [https://stackoverflow.com/a/56678271/19195633](https://stackoverflow.com/a/56678271/19195633)    |
+| `'pip' is not recognized as an internal or external command` | Make sure that you included pip with your Python installation. If you have and it's still not working, try running pip like this: `python.exe -m pip [command]`    |
 | `The script is installed in directory, which is not PATH` | [https://superuser.com/questions/1372793/the-script-is-installed-in-directory-which-is-not-path](https://superuser.com/questions/1372793/the-script-is-installed-in-directory-which-is-not-path)
 
 ## Error when running the program in the temp directory
