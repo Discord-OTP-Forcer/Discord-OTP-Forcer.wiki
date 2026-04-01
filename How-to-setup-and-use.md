@@ -95,4 +95,5 @@ If you plan on using the `Reset` mode you'll need to fill out the `newPassword` 
 
 ![plot](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/raw/branch/main/docs/assets/passreset-token-instructions/readme(3).png)
 
-_**You only need the part after `https://discord.com/reset#token=` the program will not work if you put the entire URL.**
+> [!NOTE]
+> _**You only need the part after `https://discord.com/reset#token=` the program will not work if you put the entire URL.**_
