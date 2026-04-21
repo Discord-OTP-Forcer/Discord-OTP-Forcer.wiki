@@ -1,5 +1,5 @@
 > [!NOTE]
-> The wiki has been moved to a documentation website which should make it easier to follow. This wiki may not be as up to date or may even be removed at any point. You should go to https://discord-otp-forcer.codeberg.page/en/user/setup/ instead.
+> This wiki has been moved to a documentation website which should make it easier to follow. This wiki may not be as up to date or may even be removed at some point. It is recommended to go to the [new site](https://discord-otp-forcer.codeberg.page/en/user/setup/) instead.
 
 ### Video Walkthrough
 [Aglitar](https://github.com/Aglitar) made this video tutorial on how to use it. You can follow this along if the instructions below don't help you
@@ -16,24 +16,24 @@ https://www.youtube.com/watch?v=v4skgYVmvQg
 ### Windows
 
 1. Clone/download the repository.
-    - Download repository (https://github.com/Derpitron/Discord-OTP-Forcer/archive/refs/heads/main.zip)
+    - Download repository (https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/archive/refs/heads/main.zip)
 
     *Or,*
     
     - Clone with Git
     ```
-      git clone https://github.com/Derpitron/Discord-OTP-Forcer.git
+      git clone https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer.git
       ```
 2. Go to the location you installed the repository and run `scripts/Windows/setup.cmd`.
-3. The requisite dependencies will install then the config/account.yml and config/program.yml files will open, fill out the necessary details then save the files and close Notepad. If you are ready to start a forcer session now, type Y at the prompt. A new window will open starting a forcer session.
+3. The requisite dependencies will install. After installation, the config/account.yml and config/program.yml files will open. Fill out the necessary details, then save the files and close Notepad. If you are ready to start a forcer session now, type Y at the prompt. A new window will open starting a forcer session.
 4. If you chose 'No' to starting a forcer session on the setup script, when you are ready, run `scripts/Windows/start.cmd` and follow the instructions in the command prompt. 
-5. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
+5. An automated Google Chrome window will open. If and when the hCaptcha appears, complete it as normal.
 6. Wait for either a successful login, or a closed browser window (Failure to brute force codes). Go to the "Running the program" section for the main instructions.
 ---
-### Mac OS, Linux, other Non Windows based OS
+### macOS, Linux, other Non-Windows-based OS
 1. Clone/download the repository, and `cd` to it
 ```
-git clone https://github.com/Derpitron/Discord-OTP-Forcer.git
+git clone https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer.git
 cd Discord-OTP-Forcer
 python -m venv .venv
 # Replace the below step with however you activate a virtualenv in your OS: https://docs.python.org/3/library/venv.html#creating-virtual-environments
@@ -52,7 +52,7 @@ pip install -r dependencies.txt
 ```
 python main.py
 ```
-7. An automated Google Chrome window will open. When the hCaptcha appears, complete it as normal.
+7. An automated Google Chrome window will open. If and when the hCaptcha appears, complete it as normal.
 8. **Wait for either a successful login**, or a closed browser window (Failure to brute force codes)
 9. If it succeeds, **The program will PRINT YOUR ACCOUNT TOKEN TO CONSOLE**. Be warned and don't run this where someone else could access the log. **It will also save it to a file in `secret/token.txt`**.
 10. **Do not log out of discord.com on that browser window at all**. Even if the browser closes, that's fine. just **do NOT log out** under any circumstances or the token will be regenerated, making your currently obtained token invalid and the whole effort is lost.
@@ -65,7 +65,7 @@ python main.py
 
 ---
 ### Filling out the program.yml file
-The program has two modes `Reset` and `Login` we'll need to set `programMode` to one of these.
+The program has two modes `Reset` and `Login`. You will need to set `programMode` to one of these.
  * `programMode: Reset` Will set the program to password reset mode. It'll log in to your account using the password reset token `resetToken`, enter your desired `newPassword`, and then Force codes.
  * `programMode: Login` Will set the program to login mode. This is a normal email+password login which will then (usually) ask you for a Captcha, then start Forcing codes.
 
