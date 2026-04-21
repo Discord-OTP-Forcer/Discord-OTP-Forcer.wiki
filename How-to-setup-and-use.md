@@ -3,7 +3,7 @@
 
 ### Video Walkthrough
 [Aglitar](https://github.com/Aglitar) made this video tutorial on how to use it. You can follow this along if the instructions below don't help you
-<br><br>
+<br>
 https://www.youtube.com/watch?v=v4skgYVmvQg
 
 ### Requirements
