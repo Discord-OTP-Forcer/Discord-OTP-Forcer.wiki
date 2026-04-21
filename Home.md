@@ -3,12 +3,12 @@ Discord OTP Forcer Wiki
 </h1>
 
 <p align="center">
-<b>This wiki should have all the information you'll need to setup and run the discord OTP forcer code.</b>
+<b>This wiki should have all the information you'll need to setup and run the Discord OTP Forcer</b>
 </p>
 
 ---
 
-See the [new documentation](https://discord-otp-forcer.codeberg.page/en/user/setup/) or the [legacy wiki](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/wiki/How-to-setup-and-use) to get started.
+**NEW**: Instructions on how to setup and use this program can be found on the new [Documentation](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though - just click on the Page button.
 
 ---
 
@@ -24,16 +24,22 @@ See the [new documentation](https://discord-otp-forcer.codeberg.page/en/user/set
 - Robust easy to read log formatting
 - User friendly
 
-> [!WARNING]  
-> If the program is succesful, your account token gets saved to the file `secret/token.txt` by default, **even if logging is disabled!** This is to prevent people from losing their account. It's so rare that a success occurs that I feel it was necessary for people to have it saved even if they're away from their device or inattentive.
-
 # Dependencies
 - Google Chrome
 - Python >= 3.13
-- All the libraries in `dependencies.txt` and also in `pyproject.toml`
+- All the libraries in `dependencies.txt`
+
+---
 
 # Why did I make this?
 In December 2021, I lost access to my passwords and OTP list due to a file syncing issue. I was able to recover most of the credentials, except for my Discord Alt. When I contacted Discord Support, they informed me that due to their security policy, they could not disable 2FA for that account, which while it is understandable, is unfortunate. As a proof-of-concept program, I hacked together this crude script which simply brute forces randomly generated 6 digit numbers to the Discord login's TOTP field.
+
+---
+
+# Known Issues
+- Depends on HTML element class names, and en-US localised strings on the screen in order to detect failure/success
+
+---
 
 # Credits
 - [Derpitron](https://codeberg.org/derpitron): Creator and Maintainer from April, 2022 to March, 2026
@@ -62,4 +68,4 @@ In December 2021, I lost access to my passwords and OTP list due to a file synci
     You should have received a copy of the GNU Affero General Public License
     along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-Tldr; I am not responsible for anything you do with this script, and I do not condone (but cannot prevent) the usage of this script to hack into accounts which you do not properly own. The onus is on you to not be evil. Read the [licence](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/src/branch/main/LICENSE) for full information on your rights and responsibilities which pertain to this program.
+Tldr; I am not responsible for anything you do with this script, and I do not condone (but cannot prevent) the usage of this script to hack into accounts which you do not properly own. The onus is on you to not be evil. Read the [License](https://codeberg.org/Discord-OTP-Forcer/Discord-OTP-Forcer/src/branch/main/LICENSE) for full information on your rights and responsibilities which pertain to this program.
