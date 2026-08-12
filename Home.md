@@ -7,7 +7,16 @@ Discord OTP Forcer Wiki
 </p>
 
 ---
+**NEW**: 
 
+Must update line# 195 in <strong>.\src\backend.py</strong> with correct class name for Backup input field
+<br><br>
+**Old:** ```code_field: tuple[ByType, str] = (By.CLASS_NAME, "input__0f084")```<br><br>
+**New:** ```code_field: tuple[ByType, str] = (By.CLASS_NAME, "input__75098")```
+
+---
+
+---
 **NEW**: Instructions on how to setup and use this program can be found on the new [documentation](https://discord-otp-forcer.codeberg.page/en/user/setup/) site. You can still use this wiki though - just click on the Page button at the top.
 
 ---
