@@ -6,12 +6,6 @@
 <br>
 https://www.youtube.com/watch?v=v4skgYVmvQg
 
-### Requirements
-- Python >= 3.13 (https://www.python.org/downloads)
-    - On Windows, make sure you tick `Add to PATH` upon installing to prevent issues!
- 
-- Google Chrome (https://www.google.com/chrome)
-
 ---
 ### Windows
 
