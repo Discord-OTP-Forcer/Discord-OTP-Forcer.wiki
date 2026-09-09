@@ -8,7 +8,7 @@ Discord OTP Forcer Wiki
 
 ---
 
-Instructions on how to setup and use this program can now be found on the [new documentation site](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though - just click on a page on the right-hand side (if you're on mobile, this will be at the bottom).
+Instructions on how to setup and use this program can now be found on the [new documentation site](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though - just click on any page in the Pages sidebar section on the right-hand side (if you're on mobile, this will be at the bottom).
 
 ---
 
