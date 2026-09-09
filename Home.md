@@ -8,16 +8,16 @@ Discord OTP Forcer Wiki
 
 ---
 
-Instructions on how to setup and use this program can now be found on the [new documentation site](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though - just click on the Page button at the top.
+Instructions on how to setup and use this program can now be found on the [new documentation site](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though - just click on a page on the right-hand side (if you're on mobile, this will be at the bottom).
 
 ---
 
 # Features
 - Can brute force 6-digit TOTP codes (1 million possible codes) or 8-digit backup codes (2.82 trillion possible codes) on both the standard login page and the password reset page
 - If you know part of a valid backup code, you can fill it in using a [regular expression template](https://docs.python.org/3/library/re.html#regular-expression-syntax)
-- Avoids rate limiting with a configurable cooldown between each code attempt
+- Avoids rate limiting with a configurable cool-down between each code attempt
 - Waits for you to complete the CAPTCHA, if necessary
-- Saves your account token to a file if the code was correct and it succesfully logs you in (no lost account just because you accidentally closed the program/browser!)
+- Saves your account token to a file if the code was correct and it successfully logs you in (no lost account just because you accidentally closed the program/browser!)
 - Automatically prints useful info such as time taken, number of codes attempted and when the program finishes
 - Blocks analytics URLs such as Cloudflare Analytics, Discord Science and Sentry.io
 - Robust and easy to read log formatting
@@ -36,7 +36,7 @@ In December 2021, I lost access to my passwords and OTP list due to a file synci
 ---
 
 # Known Issues
-- Depends on HTML element class names, and en-US localised strings on the screen in order to detect failure/success
+- Depends on HTML element class names and en-US localised strings on the screen in order to detect failure/success
 
 ---
 
@@ -44,11 +44,11 @@ In December 2021, I lost access to my passwords and OTP list due to a file synci
 - [Derpitron](https://codeberg.org/derpitron): Creator and Maintainer from April 2022 to March 2026
 - [SpaghettDev](https://github.com/SpaghettDev): Creator of [frick-discord-2fa](https://github.com/SpaghettDev/frick-discord-2fa) script. Which gave me the base for the codegen.py and textcolor.py libraries. This program wouldn't exist without his inspiration ❤️
 - [Luminaex](https://github.com/Luminaex) for implementing 8-char Backup OTP code brute-forcing, Password Reset OTP forcing, various bug fixes, and maintaining this program when I couldn't ❤️
-- [progressEdd](https://github.com/progressEdd) for fixing a chromedriver installation bug a while ago ❤️
+- [progressEdd](https://github.com/progressEdd) for fixing a ChromeDriver installation bug a while ago ❤️
 - [nyathea](https://github.com/nyathea) for adding a missing config option ❤️
 - [ultrafunkamsterdam](https://github.com/ultrafunkamsterdam): Creator and former maintainer of the `undetected-chromedriver` library that this program was using before ❤️
 - [mdmintz](https://github.com/mdmintz) for making and maintaining [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) library that this program relies on!
-- [MicXDev](https://codeberg.org/MicXDev): Maintainer of cmd files for Windows!
+- [MicXDev](https://codeberg.org/MicXDev): Maintainer of the batch files for Windows!
 - [inbydev](https://codeberg.org/inbydev): Maintainer since February 2026
 
 ---
