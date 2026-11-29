@@ -8,7 +8,7 @@ Discord OTP Forcer Wiki
 
 ---
 
-Instructions on how to setup and use this program can now be found on the [new documentation site](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though - just click on any page in the Pages sidebar section on the right-hand side (if you're on mobile, this will be at the bottom).
+Instructions on how to setup and use this program can now be found on the [new documentation site](https://discord-otp-forcer.codeberg.page/en/user/setup/). You can still use this wiki though! Just click on any page in the Pages sidebar section on the right-hand side (if you're on mobile, this will be at the bottom).
 
 There are also video tutorials for [Windows](https://www.youtube.com/watch?v=v4skgYVmvQg) and [macOS](https://www.youtube.com/watch?v=H1f_exxU-Nc) if you prefer. A lot of information in both of these tutorials overlap and the same core principle applies to all operating systems. This means that if you find some parts of either video more helpful, it is more than likely that you can refer to both.
 
@@ -18,12 +18,11 @@ There are also video tutorials for [Windows](https://www.youtube.com/watch?v=v4s
 - Can brute force 6-digit TOTP codes (1 million possible codes) or 8-digit backup codes (2.82 trillion possible codes) on both the standard login page and the password reset page
 - If you know part of a valid backup code, you can fill it in using a [regular expression template](https://docs.python.org/3/library/re.html#regular-expression-syntax)
 - Avoids rate limiting with a configurable cool-down between each code attempt
-- Waits for you to complete the CAPTCHA if necessary
+- Waits for you to complete the CAPTCHA (if necessary)
 - Saves your account token to a file if the code was correct and it successfully logs you in (no lost account just because you accidentally closed the program/browser!)
 - Automatically prints useful info such as time taken, number of codes attempted and when the program finishes
 - Blocks analytics URLs such as Cloudflare Analytics, Discord Science and Sentry.io
-- Robust and easy to read log formatting
-- User-friendly and easy to use,with clear status and error messages
+- User-friendly and easy to use, with clear and easy to read status and error messages
 
 # Requirements
 - A Chromium-based browser (most mainstream ones are supported)
